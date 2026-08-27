@@ -17,6 +17,12 @@ const sequence = (prefix: string, count: number, suffix = ".jpeg") =>
 
 const collections: Collection[] = [
   {
+    title: "Diretoria 2026–2030",
+    subtitle: "Gestão 2026–2030 · 1 foto",
+    cover: "diretoria-2026-2030.jpeg",
+    images: ["diretoria-2026-2030.jpeg"],
+  },
+  {
     title: "Oficina de Férias",
     subtitle: "Janeiro de 2026 · 11 fotos",
     cover: "oficina-de-ferias-janeiro.jpeg",
@@ -96,6 +102,19 @@ const collections: Collection[] = [
     subtitle: "Julho de 2026 · 1 imagem",
     cover: "julho 2026.jpeg",
     images: ["julho 2026.jpeg"],
+  },
+  {
+    title: "Banda na Escola — Agosto",
+    subtitle: "25/08/2026 · E.E. Luiz Martini · 6 imagens",
+    cover: "banda-na-escola-agosto-2026-cartaz.jpeg",
+    images: [
+      "banda-na-escola-agosto-2026-cartaz.jpeg",
+      "banda-na-escola-agosto-2026-01.jpeg",
+      "banda-na-escola-agosto-2026-02.jpeg",
+      "banda-na-escola-agosto-2026-03.jpeg",
+      "banda-na-escola-agosto-2026-04.jpeg",
+      "banda-na-escola-agosto-2026-05.jpeg",
+    ],
   },
   {
     title: "Recital de Flauta Doce",
@@ -241,6 +260,12 @@ const documents: TransparencyDocument[] = [
     title: "Prestação de Contas — Junho/2026",
     file: "Prestacao de Contas - Junho 2026.pdf",
     meta: "Referente a junho de 2026",
+  },
+  {
+    category: "Prestação de Contas",
+    title: "Prestação de Contas — Julho/2026",
+    file: "Prestacao de Contas - Julho 2026.pdf",
+    meta: "Referente a julho de 2026",
   },
   {
     category: "Emendas Parlamentares",
