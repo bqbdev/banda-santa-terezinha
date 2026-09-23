@@ -117,6 +117,18 @@ const collections: Collection[] = [
     ],
   },
   {
+    title: "Concerto da Independência",
+    subtitle: "06/09/2026 · Feira Livre de Domingo · 5 imagens",
+    cover: "concerto-independencia-2026-cartaz.jpeg",
+    images: [
+      "concerto-independencia-2026-cartaz.jpeg",
+      "concerto-independencia-2026-01.jpeg",
+      "concerto-independencia-2026-02.jpeg",
+      "concerto-independencia-2026-03.jpeg",
+      "concerto-independencia-2026-04.jpeg",
+    ],
+  },
+  {
     title: "Recital de Flauta Doce",
     subtitle: "Musicalização · 5 fotos",
     cover: "Recital de Musicalização com Flauta doce 1.jpeg",
@@ -266,6 +278,12 @@ const documents: TransparencyDocument[] = [
     title: "Prestação de Contas — Julho/2026",
     file: "Prestacao de Contas - Julho 2026.pdf",
     meta: "Referente a julho de 2026",
+  },
+  {
+    category: "Prestação de Contas",
+    title: "Prestação de Contas — Agosto/2026",
+    file: "Prestacao de Contas - Agosto 2026.pdf",
+    meta: "Referente a agosto de 2026",
   },
   {
     category: "Emendas Parlamentares",
