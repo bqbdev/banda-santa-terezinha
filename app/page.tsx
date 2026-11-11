@@ -129,6 +129,17 @@ const collections: Collection[] = [
     ],
   },
   {
+    title: "Coral Infanto-Juvenil",
+    subtitle: "13/10/2026 · EMEF Isaura · 4 imagens",
+    cover: "coral-infanto-juvenil-outubro-2026-banner.jpeg",
+    images: [
+      "coral-infanto-juvenil-outubro-2026-banner.jpeg",
+      "coral-infanto-juvenil-outubro-2026-01.jpeg",
+      "coral-infanto-juvenil-outubro-2026-02.jpeg",
+      "coral-infanto-juvenil-outubro-2026-03.jpeg",
+    ],
+  },
+  {
     title: "Recital de Flauta Doce",
     subtitle: "Musicalização · 5 fotos",
     cover: "Recital de Musicalização com Flauta doce 1.jpeg",
@@ -284,6 +295,18 @@ const documents: TransparencyDocument[] = [
     title: "Prestação de Contas — Agosto/2026",
     file: "Prestacao de Contas - Agosto 2026.pdf",
     meta: "Referente a agosto de 2026",
+  },
+  {
+    category: "Prestação de Contas",
+    title: "Prestação de Contas — Setembro/2026",
+    file: "Prestacao de Contas - Setembro 2026.pdf",
+    meta: "Referente a setembro de 2026",
+  },
+  {
+    category: "Prestação de Contas",
+    title: "Prestação de Contas — Outubro/2026",
+    file: "Prestacao de Contas - Outubro 2026.pdf",
+    meta: "Referente a outubro de 2026",
   },
   {
     category: "Emendas Parlamentares",
