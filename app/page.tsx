@@ -140,6 +140,18 @@ const collections: Collection[] = [
     ],
   },
   {
+    title: "Audição de Fim de Ano",
+    subtitle: "24/11/2026 · Refeitório do CAIC · 10 imagens",
+    cover: "audicao-2026-banner.jpeg",
+    images: ["audicao-2026-banner.jpeg", ...sequence("audicao-2026-", 9)],
+  },
+  {
+    title: "Concerto de Natal",
+    subtitle: "15/12/2026 · Paróquia Nossa Senhora Aparecida · 8 imagens",
+    cover: "natal-2026-banner.jpeg",
+    images: ["natal-2026-banner.jpeg", ...sequence("natal-2026-", 7)],
+  },
+  {
     title: "Recital de Flauta Doce",
     subtitle: "Musicalização · 5 fotos",
     cover: "Recital de Musicalização com Flauta doce 1.jpeg",
@@ -307,6 +319,12 @@ const documents: TransparencyDocument[] = [
     title: "Prestação de Contas — Outubro/2026",
     file: "Prestacao de Contas - Outubro 2026.pdf",
     meta: "Referente a outubro de 2026",
+  },
+  {
+    category: "Prestação de Contas",
+    title: "Prestação de Contas — Novembro/2026",
+    file: "Prestacao de Contas - Novembro 2026.pdf",
+    meta: "Referente a novembro de 2026",
   },
   {
     category: "Emendas Parlamentares",
